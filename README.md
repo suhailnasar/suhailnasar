@@ -50,9 +50,9 @@
 - RESTful backend with 8+ endpoints using Flask and SQLAlchemy ORM
 - Mobile-first responsive UI with semester/subject navigation
 - 
-## PalmScript — Real-Time ASL Sign Language to Text
 
-Python  MediaPipe  scikit-learn  OpenCV  Gradio
+## [PalmScript — Real-Time ASL Sign Language to Text](https://github.com/suhailnasar/PalmScript)
+`Python`  `MediaPipe`  `scikit-learn`  `OpenCV`  `Gradio`
 
 - Built a real-time ASL alphabet recognition system using webcam input and MediaPipe hand landmark extraction
 - Trained a Neural Network on 66,272 hand landmark samples achieving 99.38% classification accuracy across 29 ASL classes

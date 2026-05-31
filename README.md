@@ -83,6 +83,8 @@ Live Demo: https://huggingface.co/spaces/Suhailnasar/PalmScript
 - 🎓 Machine Learning with Python — **IBM**
 - 🎓 Introduction to Deep Learning & Neural Networks with Keras — **IBM**
 - 🎓 Programming for Everybody (Python) — **University of Michigan**
+- 🎓 Flask Fundamentals, App Basics and FOod Tracker App — **Packt**
+- 🎓 Introduction to Computer Vision — **MathWorks**
 - 🎓 HTML5 Application Development Fundamentals — **Certiport (Pearson VUE)**
 
 ---

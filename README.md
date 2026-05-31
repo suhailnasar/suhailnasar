@@ -49,7 +49,8 @@
 - Engineered PDF extraction pipeline using PyMuPDF
 - RESTful backend with 8+ endpoints using Flask and SQLAlchemy ORM
 - Mobile-first responsive UI with semester/subject navigation
-- 
+  
+
 
 ## [PalmScript — Real-Time ASL Sign Language to Text](https://github.com/suhailnasar/PalmScript)
 `Python`  `MediaPipe`  `scikit-learn`  `OpenCV`  `Gradio`

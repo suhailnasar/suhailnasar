@@ -49,7 +49,18 @@
 - Engineered PDF extraction pipeline using PyMuPDF
 - RESTful backend with 8+ endpoints using Flask and SQLAlchemy ORM
 - Mobile-first responsive UI with semester/subject navigation
+- 
+## PalmScript — Real-Time ASL Sign Language to Text
 
+Python  MediaPipe  scikit-learn  OpenCV  Gradio
+
+- Built a real-time ASL alphabet recognition system using webcam input and MediaPipe hand landmark extraction
+- Trained a Neural Network on 66,272 hand landmark samples achieving 99.38% classification accuracy across 29 ASL classes
+- Engineered a smart sentence builder with auto word/sentence detection based on hand presence timing
+- Landmark-based approach provides lighting independence by using 63 coordinate values instead of raw pixels
+- Deployed as a live public web app on Hugging Face Spaces with a custom dark-themed Gradio UI
+
+Live Demo: https://huggingface.co/spaces/Suhailnasar/PalmScript
 ---
 
 ## 💼 Experience
